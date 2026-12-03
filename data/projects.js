@@ -64,9 +64,11 @@ export const PROJECTS = [
   },
   {
     title: 'Sunalaa',
-    image: null,
+    image: '/projects/sunalaa.jpeg',
+    imageType: 'mobile',
     tags: ['Next.js 14', 'NestJS', 'Docker'],
     link: 'https://sunalaa.com',
+    offline: true, // site hors ligne : on affiche une mention au lieu du lien (repasser à false quand il revient)
     fr: { category: 'Plateforme web', desc: 'Plateforme communautaire de fidélité bilingue FR/EN : parrainage, missions et back-office complet.' },
     en: { category: 'Web platform', desc: 'Bilingual FR/EN community loyalty platform: referrals, missions and a full back office.' },
   },

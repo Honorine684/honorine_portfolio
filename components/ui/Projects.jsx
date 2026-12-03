@@ -237,15 +237,22 @@ function ProjectCard({ project, lang, t, index, onOpenImage }) {
         <p className="text-slate-400 text-xs md:text-sm leading-relaxed">{txt.desc}</p>
         <div className="mt-auto pt-3 border-t border-white/5 flex flex-col gap-3">
           <Tags tags={project.tags} />
-          <a
-            href={project.link}
-            {...EXTERNAL}
-            className="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-white hover:text-brand-primary transition w-fit"
-          >
-            <ExternalLink size={14} />
-            {t.projects.visit}
-            <span className="font-mono font-normal text-slate-500">{domainOf(project.link)}</span>
-          </a>
+          {project.offline ? (
+            <span className="inline-flex items-center gap-1.5 text-xs md:text-sm text-slate-500">
+              <Globe size={14} />
+              {t.projects.offline}
+            </span>
+          ) : (
+            <a
+              href={project.link}
+              {...EXTERNAL}
+              className="inline-flex items-center gap-1.5 text-xs md:text-sm font-bold text-white hover:text-brand-primary transition w-fit"
+            >
+              <ExternalLink size={14} />
+              {t.projects.visit}
+              <span className="font-mono font-normal text-slate-500">{domainOf(project.link)}</span>
+            </a>
+          )}
         </div>
       </div>
     </motion.article>
