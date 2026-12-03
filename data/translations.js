@@ -3,7 +3,7 @@ export const translations = {
   fr: {
     nav: { projects: 'Projets', journey: 'Parcours', stack: 'Stack', contact: 'Contact', cta: 'Me contacter', lang: 'EN', langLabel: 'Switch to English' },
     hero: {
-      status: 'DISPONIBLE DÈS LE 7 DÉCEMBRE 2026 · FREELANCE · TÉLÉTRAVAIL',
+      status: 'DISPONIBLE · FREELANCE · TÉLÉTRAVAIL',
       // a: true = mot en couleur d'accent
       title: [
         ['Je'], ['conçois'], ['des'], ['plateformes'], ['web', true], ['et'], ['des'], ['applis'], ['mobiles,', true],
@@ -26,7 +26,7 @@ export const translations = {
       paused: 'Plateforme en pause',
       simplified: 'Écrans simplifiés en attendant les vraies captures.',
     },
-    journey: { title: ['MON', 'PARCOURS'], ready: '> Disponible pour une mission dès le 7 décembre 2026_' },
+    journey: { title: ['MON', 'PARCOURS'], ready: '> Disponible pour une mission Flutter_' },
     stack: {
       tag: '[ ARSENAL TECHNIQUE ]',
       title: ['Ma', 'stack'],
@@ -46,7 +46,7 @@ export const translations = {
   en: {
     nav: { projects: 'Projects', journey: 'Journey', stack: 'Stack', contact: 'Contact', cta: 'Contact me', lang: 'FR', langLabel: 'Passer en français' },
     hero: {
-      status: 'AVAILABLE FROM DECEMBER 7, 2026 · FREELANCE · REMOTE',
+      status: 'AVAILABLE · FREELANCE · REMOTE',
       title: [
         ['I'], ['build'], ['web', true], ['platforms'], ['and'], ['mobile', true], ['apps,'], ['from'], ['idea'], ['to'], ['production.', true],
       ],
@@ -67,7 +67,7 @@ export const translations = {
       paused: 'Platform on hold',
       simplified: 'Simplified screens until the real screenshots are added.',
     },
-    journey: { title: ['MY', 'JOURNEY'], ready: '> Available for a project from December 7, 2026_' },
+    journey: { title: ['MY', 'JOURNEY'], ready: '> Available for a Flutter contract_' },
     stack: {
       tag: '[ TECH ARSENAL ]',
       title: ['My', 'stack'],
