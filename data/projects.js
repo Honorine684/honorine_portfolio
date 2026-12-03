@@ -2,7 +2,7 @@
 // Pour ajouter une capture : déposer le fichier dans public/projects/ et renseigner `image`.
 // Si `image` vaut null, la carte affiche un visuel de remplacement propre.
 
-export const CV_URL = '/Honorine_GABIAM_Fullstack.pdf';
+export const CV_URL = '/Honorine_GABIAM_CV_Flutter.pdf';
 
 // --- APPLICATION PUBLIÉE (mise en avant) ---
 export const FEATURED_PROJECT = {
