@@ -16,11 +16,12 @@ export const translations = {
       title: "MON",
       title_highlight: "PARCOURS",
       timeline: [
-        { year: "Juil. 2025 à oct. 2026", title: "Développement full-stack", desc: "Epitech Bénin (Coding Academy). Formation intensive en développement web et mobile full-stack." },
+        { year: "Mai 2026 à nov. 2026", title: "Programme Entrepreneurship from Benin to World", desc: "Future Studio. Programme d'entrepreneuriat dans lequel est né VibenGo." },
+        { year: "Juil. 2025 à mars 2026", title: "Développement full-stack", desc: "Epitech Bénin (Coding Academy). Formation intensive en développement web et mobile full-stack." },
         { year: "Déc. 2024 à mai 2025", title: "Développement d'applications mobiles (Flutter)", desc: "Tita Formation, Bénin." },
         { year: "Nov. 2021 à mai 2024", title: "Licence professionnelle en systèmes informatiques et logiciels", desc: "UATM, Gasa Formation." }
       ],
-      badge: "Prête pour le prochain challenge"
+      badge: "Disponible pour une mission Flutter dès le 7 décembre 2026"
     },
     skills: {
       title: "ARSENAL",
@@ -72,11 +73,12 @@ export const translations = {
       title: "MY",
       title_highlight: "JOURNEY",
       timeline: [
-        { year: "Jul 2025 to Oct 2026", title: "Full-stack development", desc: "Epitech Benin (Coding Academy). Intensive full-stack web and mobile development program." },
+        { year: "May 2026 to Nov 2026", title: "Entrepreneurship from Benin to World program", desc: "Future Studio. Entrepreneurship program where VibenGo was born." },
+        { year: "Jul 2025 to Mar 2026", title: "Full-stack development", desc: "Epitech Benin (Coding Academy). Intensive full-stack web and mobile development program." },
         { year: "Dec 2024 to May 2025", title: "Mobile app development (Flutter)", desc: "Tita Formation, Benin." },
         { year: "Nov 2021 to May 2024", title: "Professional bachelor's degree in computer systems and software", desc: "UATM, Gasa Formation." }
       ],
-      badge: "Ready for the next challenge"
+      badge: "Available for a Flutter contract from December 7, 2026"
     },
     skills: {
       title: "TECHNICAL",

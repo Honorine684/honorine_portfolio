@@ -8,7 +8,8 @@ export default function About() {
   const dotColors = [
     "bg-brand-primary",
     "bg-brand-secondary",
-    "bg-blue-400"
+    "bg-blue-400",
+    "bg-slate-400"
   ];
 
   return (
