@@ -9,7 +9,7 @@ import About from '@/components/ui/About';
 import Skills from '@/components/ui/Skills';
 import Projects from '@/components/ui/Projects';
 import Contact from '@/components/ui/Contact';
-import Typewriter from 'typewriter-effect';
+import { CV_URL } from '@/data/projects';
 import SmartOrbitControls from '@/components/canvas/SmartOrbitControls'; 
 import Mobile3DUI from '@/components/ui/Mobile3DUI';
 import { Download, Home as HomeIcon, User, Code, Mail, Globe } from 'lucide-react'; 
@@ -100,18 +100,9 @@ export default function Home() {
                   Honorine GABIAM
                 </h2>
                 
-                <div className="text-xl sm:text-2xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-secondary min-h-[60px] sm:min-h-[80px] md:min-h-[100px] flex items-center justify-center md:justify-start">
-                    <Typewriter
-                        key={lang} 
-                        options={{
-                            strings: t.hero.roles,
-                            autoStart: true,
-                            loop: true,
-                            delay: 50,
-                            deleteSpeed: 30,
-                        }}
-                    />
-                </div>
+                <h3 className="text-xl sm:text-2xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-secondary leading-snug">
+                    {t.hero.role}
+                </h3>
                 
                 <p className="text-slate-400 text-xs sm:text-sm md:text-base mt-4 md:mt-6 mb-6 md:mb-8 max-w-lg font-sans mx-auto md:mx-0 leading-relaxed">
                    {t.hero.desc}
@@ -123,8 +114,9 @@ export default function Home() {
                   </a>
                   
                   <a 
-                    href="/Honorine_GABIAM_Fullstack.pdf" 
-                    download="Honorine_GABIAM_Fullstack.pdf"
+                    href={CV_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="group px-6 md:px-8 py-2.5 md:py-3 bg-transparent text-white border border-white/20 font-bold rounded-lg hover:border-brand-primary hover:text-brand-primary transition text-center flex items-center justify-center gap-2 text-sm md:text-base"
                   >
                       <Download size={16} className="md:w-[18px] md:h-[18px] group-hover:animate-bounce" />

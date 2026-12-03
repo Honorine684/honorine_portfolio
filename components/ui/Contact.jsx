@@ -1,7 +1,8 @@
 'use client';
 import { useState } from 'react';
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Github, Linkedin, Send, CheckCircle, AlertCircle, FileText } from "lucide-react";
+import { CV_URL } from '@/data/projects';
 import { useLanguage } from '@/context/LanguageContext';
 
 export default function Contact() {
@@ -97,13 +98,17 @@ export default function Contact() {
 
             </div>
 
-            {/* Réseaux Sociaux */}
-            <div className="flex gap-4 mt-8 md:mt-10">
-              <a href="https://github.com/Honorine684" target="_blank" rel="noopener noreferrer" className="p-3 bg-brand-text text-slate-400 rounded-full hover:bg-brand-primary transition hover:-translate-y-1">
+            {/* Réseaux Sociaux + CV */}
+            <div className="flex flex-wrap items-center gap-4 mt-8 md:mt-10">
+              <a href="https://github.com/Honorine684" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="p-3 bg-brand-text text-slate-400 rounded-full hover:bg-brand-primary transition hover:-translate-y-1">
                 <Github size={20} className="md:w-6 md:h-6" />
               </a>
-              <a href="https://linkedin.com/in/honorine-gabiam-a22679279" target="_blank" rel="noopener noreferrer" className="p-3 bg-[#0077B5] text-slate-400 rounded-full hover:bg-brand-primary transition hover:-translate-y-1">
+              <a href="https://linkedin.com/in/honorine-gabiam-a22679279" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="p-3 bg-[#0077B5] text-slate-400 rounded-full hover:bg-brand-primary transition hover:-translate-y-1">
                 <Linkedin size={20} className="md:w-6 md:h-6" />
+              </a>
+              <a href={CV_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-4 py-3 bg-brand-primary text-black font-bold rounded-full text-xs md:text-sm hover:scale-105 transition">
+                <FileText size={18} />
+                {t.contact.cv}
               </a>
             </div>
           </motion.div>
@@ -180,19 +185,19 @@ export default function Contact() {
                 {status === 'loading' && (
                   <>
                     <div className="w-5 h-5 border-2 border-black border-t-transparent rounded-full animate-spin"></div>
-                    Envoi en cours...
+                    {t.contact.status.loading}
                   </>
                 )}
                 {status === 'success' && (
                   <>
                     <CheckCircle size={20} />
-                    Message envoyé !
+                    {t.contact.status.success}
                   </>
                 )}
                 {status === 'error' && (
                   <>
                     <AlertCircle size={20} />
-                    Erreur, réessayez
+                    {t.contact.status.error}
                   </>
                 )}
                 {!status && (

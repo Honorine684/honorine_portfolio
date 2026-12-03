@@ -5,16 +5,10 @@ import { motion } from 'framer-motion';
 import TechChips from '../canvas/TechChips';
 import { useLanguage } from '@/context/LanguageContext';
 
-const SKILLS_LIST = [
-  "Dart", "PHP", "Python", "Java", "Javascript",
-  "React", "Next.js", "Symfony", "Laravel", 
-  "Flutter", "Vue.js", "Firebase", "MongoDB", 
-  "GitHub", "Sqlite", "MySql", "Trello", "Planner",
-  "Figma", "Flask", "React Native","Postman"
-];
+import { SKILL_GROUPS } from '@/data/projects';
 
 export default function Skills() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
 
   return (
     <section id="skills" className="py-24 w-full bg-transparent relative overflow-hidden min-h-screen">
@@ -45,22 +39,35 @@ export default function Skills() {
       </div>
 
       {/* LISTE STATIQUE - HARMONISÉ */}
-      <div className="max-w-4xl mx-auto px-6 mt-8 relative z-10">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 mt-8 relative z-10">
         <div className="text-center text-[10px] md:text-xs text-slate-500 font-mono mb-6">
             {t.skills.list_title}
         </div>
         
-        <div className="flex flex-wrap justify-center gap-3">
-            {SKILLS_LIST.map((skill, index) => (
-                <motion.span 
-                    key={index}
-                    initial={{ opacity: 0, y: 10 }}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {SKILL_GROUPS.map((group, index) => (
+                <motion.div
+                    key={group.key}
+                    initial={{ opacity: 0, y: 15 }}
                     whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ delay: index * 0.05 }}
-                    className="px-4 py-2 bg-white/5 border border-white/10 rounded-lg text-xs md:text-sm font-medium text-slate-300 hover:border-brand-primary hover:text-brand-primary hover:bg-brand-primary/10 transition cursor-default backdrop-blur-sm"
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.4, delay: index * 0.08 }}
+                    className={`p-5 bg-white/5 border border-white/10 rounded-xl backdrop-blur-sm hover:border-brand-primary/40 transition ${group.key === 'mobile' ? 'border-brand-primary/40 lg:col-span-2' : ''}`}
                 >
-                    {skill}
-                </motion.span>
+                    <h3 className="font-display text-sm font-bold text-brand-primary tracking-widest uppercase mb-3">
+                        {group[lang].label}
+                    </h3>
+                    <div className="flex flex-wrap gap-2">
+                        {group[lang].items.map((skill) => (
+                            <span
+                                key={skill}
+                                className="px-3 py-1.5 bg-white/5 border border-white/10 rounded-lg text-xs md:text-sm font-medium text-slate-300 hover:border-brand-primary hover:text-brand-primary transition cursor-default"
+                            >
+                                {skill}
+                            </span>
+                        ))}
+                    </div>
+                </motion.div>
             ))}
         </div>
       </div>

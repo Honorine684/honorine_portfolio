@@ -5,12 +5,12 @@ export const translations = {
     hero: {
       intro: "HELLO, JE SUIS",
       title: "HONORINE GABIAM",
-      roles: ['DÉVELOPPEUSE FULLSTACK', 'DÉVELOPPEUSE WEB', 'DÉVELOPPEUSE MOBILE', 'TECH LEAD JUNIOR', 'SOLUTION DRIVEN'],
+      role: "Développeuse mobile Flutter | Full-stack",
       speech_bubble: ['Hello ! 👋', 'Honorine à votre service', 'Vous avez une idée ?', 'Moi j’ai le clavier 😄'],
-      desc: "J’avance avec curiosité, discipline et énergie : créer, corriger, améliorer… c’est plus qu’un métier, c’est ma manière d’aider les gens et de laisser une trace utile.",
-      btn_work: "VOIR MES TRAVAUX",
-      btn_cv: "TÉLÉCHARGER CV",
-      status: "DISPONIBLE POUR FREELANCE"
+      desc: "J'ai publié une application Flutter sur l'App Store et Google Play et livré une dizaine de plateformes web et mobile, du MVP à la mise en production.",
+      btn_work: "VOIR MES PROJETS",
+      btn_cv: "VOIR MON CV (PDF)",
+      status: "DISPONIBLE EN FREELANCE · TÉLÉTRAVAIL"
     },
     about: {
       title: "MON",
@@ -25,31 +25,32 @@ export const translations = {
     skills: {
       title: "ARSENAL",
       title_highlight: "TECHNIQUE",
-      subtitle: "Stack moderne pour des performances optimales.",
-      list_title: "[ TECHNOLOGIES MAÎTRISÉES ]"
+      subtitle: "Du mobile Flutter au back-end, les outils que j'utilise en production.",
+      list_title: "[ COMPÉTENCES PAR DOMAINE ]"
     },
     projects: {
       title: "PORTFOLIO",
       title_highlight: "SÉLECTIF",
-      subtitle: "// COLLECTION DE PROJETS // ÉDITION 2024 - 2025",
-      btn_github: "EXPLORER TOUT LE REPO",
-      // --- AJOUT ICI : LA LISTE DES PROJETS (FR) ---
-      list: [
-        { title: "Pineapple Movies", category: "Web App", desc: "Cinémathèque interactive connectée à l'API TMDB. Recherche instantanée et UI fluide." },
-        { title: "Benin Jeux", category: "Platform", desc: "Plateforme éducative de QCM avec système de paiement et monétisation intégré." },
-        { title: "YOWL", category: "Social", desc: "Espace de commentaires décentralisé. Une approche moderne de l'expression libre." },
-        { title: "Post-it App", category: "Tool", desc: "Gestionnaire de tâches minimaliste avec sauvegarde locale et Drag & Drop." },
-        { title: "DJAYE", category: "Mobile & AI", desc: "Assistant personnel intelligent sur mobile. L'IA au service du quotidien." },
-        { title: "TrellTech", category: "Mobile", desc: "Clone fonctionnel de Trello sur mobile avec gestion d'API et synchronisation." }
-      ]
+      subtitle: "// PROJETS LIVRÉS EN PRODUCTION",
+      btn_github: "VOIR MON GITHUB",
+      featured_label: "APPLICATION PUBLIÉE",
+      app_store_small: "Télécharger dans",
+      play_store_small: "Disponible sur",
+      visit: "Voir le site",
+      zoom: "Agrandir l'image",
+      other_title: "AUTRES PROJETS",
+      other_subtitle: "Projets de formation et d'exploration.",
+      no_link: "Pas de version en ligne"
     },
     contact: {
       title: "INITIALISER LA",
       title_highlight: "CONNEXION",
-      desc: "Vous avez un projet innovant ? Une idée à concrétiser ? Discutons-en et tissons l'avenir ensemble.",
-      infos: { email: "Email", phone: "Téléphone", location: "Localisation", location_val: "Cotonou, Bénin" },
+      desc: "Disponible en freelance et en télétravail pour vos applications mobiles Flutter et vos plateformes web. Parlons de votre projet.",
+      infos: { email: "Email", phone: "Téléphone", location: "Localisation", location_val: "Cotonou, Bénin · télétravail" },
+      cv: "TÉLÉCHARGER MON CV (PDF)",
+      status: { loading: "Envoi en cours...", success: "Message envoyé !", error: "Erreur, réessayez" },
       form: { name: "Nom", firstname: "Prénom", email: "Email", message: "Message", placeholder_name: "Votre nom", placeholder_firstname: "Votre prénom", placeholder_email: "exemple@email.com", placeholder_message: "Parlons de votre projet...", btn: "ENVOYER LE MESSAGE" },
-      footer: "© 2025 HONORINE GABIAM."
+      footer: "© 2026 HONORINE GABIAM."
     }
   },
 
@@ -59,12 +60,12 @@ export const translations = {
     hero: {
       intro: "HELLO, I AM",
       title: "HONORINE GABIAM",
-      roles: ['FULLSTACK DEVELOPER', 'WEB DEVELOPER', 'MOBILE DEVELOPER', 'JUNIOR TECH LEAD', 'SOLUTION DRIVEN'],
+      role: "Flutter Mobile Developer | Full-stack",
       speech_bubble: ['Hello! 👋', 'Honorine at your service', 'You have an idea?', 'I have the keyboard 😄'],
-      desc: "I move forward with curiosity, discipline, and energy: creating, fixing, improving… it's more than a job, it's my way of helping people and leaving a useful mark.",
-      btn_work: "VIEW MY WORK",
-      btn_cv: "DOWNLOAD RESUME",
-      status: "AVAILABLE FOR FREELANCE"
+      desc: "I shipped a Flutter app on the App Store and Google Play and delivered about ten web and mobile platforms, from MVP to production.",
+      btn_work: "VIEW MY PROJECTS",
+      btn_cv: "VIEW MY RESUME (PDF)",
+      status: "AVAILABLE FOR FREELANCE · REMOTE"
     },
     about: {
       title: "MY",
@@ -79,31 +80,32 @@ export const translations = {
     skills: {
       title: "TECHNICAL",
       title_highlight: "ARSENAL",
-      subtitle: "Modern stack for optimal performance.",
-      list_title: "[ MASTERED TECHNOLOGIES ]"
+      subtitle: "From Flutter mobile to back end, the tools I use in production.",
+      list_title: "[ SKILLS BY AREA ]"
     },
     projects: {
       title: "SELECTIVE",
       title_highlight: "PORTFOLIO",
-      subtitle: "// PROJECT COLLECTION // 2024 - 2025 EDITION",
-      btn_github: "EXPLORE FULL REPO",
-      // --- AJOUT ICI : LA LISTE DES PROJETS (EN) ---
-      list: [
-        { title: "Pineapple Movies", category: "Web App", desc: "Interactive movie library connected to the TMDB API. Instant search and fluid UI." },
-        { title: "Benin Jeux", category: "Platform", desc: "Educational quiz platform with integrated payment system and monetization." },
-        { title: "YOWL", category: "Social", desc: "Decentralized comment space. A modern approach to free expression." },
-        { title: "Post-it App", category: "Tool", desc: "Minimalist task manager with local storage and Drag & Drop." },
-        { title: "DJAYE", category: "Mobile & AI", desc: "Intelligent personal assistant on mobile. AI at the service of daily life." },
-        { title: "TrellTech", category: "Mobile", desc: "Functional Trello clone on mobile with API management and synchronization." }
-      ]
+      subtitle: "// PROJECTS SHIPPED TO PRODUCTION",
+      btn_github: "VIEW MY GITHUB",
+      featured_label: "PUBLISHED APP",
+      app_store_small: "Download on the",
+      play_store_small: "Get it on",
+      visit: "Visit site",
+      zoom: "Enlarge image",
+      other_title: "OTHER PROJECTS",
+      other_subtitle: "Training and exploration projects.",
+      no_link: "No live version"
     },
     contact: {
       title: "INITIATE",
       title_highlight: "CONNECTION",
-      desc: "Got an innovative project? An idea to bring to life? Let's discuss and weave the future together.",
-      infos: { email: "Email", phone: "Phone", location: "Location", location_val: "Cotonou, Benin" },
+      desc: "Available for freelance and remote work on Flutter mobile apps and web platforms. Let's talk about your project.",
+      infos: { email: "Email", phone: "Phone", location: "Location", location_val: "Cotonou, Benin · remote" },
+      cv: "DOWNLOAD MY RESUME (PDF)",
+      status: { loading: "Sending...", success: "Message sent!", error: "Error, please try again" },
       form: { name: "Last Name", firstname: "First Name", email: "Email", message: "Message", placeholder_name: "Your last name", placeholder_firstname: "Your first name", placeholder_email: "example@email.com", placeholder_message: "Let's talk about your project...", btn: "SEND MESSAGE" },
-      footer: "© 2025 HONORINE GABIAM."
+      footer: "© 2026 HONORINE GABIAM."
     }
   }
 };

@@ -10,12 +10,12 @@ import Logo from '@/components/ui/Logo';
 export const metadata = {
   metadataBase: new URL('https://honorine-portfolio.vercel.app/'), // Remplace par ton URL Vercel finale
   title: {
-    default: "Honorine GABIAM | Développeuse Fullstack & Tech Lead",
+    default: "Honorine GABIAM | Développeuse mobile Flutter | Full-stack",
     template: "%s | Honorine GABIAM"
   },
 
-  description: "Portfolio de Dédé Honorine GABIAM, experte en développement Web (React, Next.js, Symfony) et Mobile (Flutter). Découvrez mes projets 3D immersifs.",
-  keywords: ["Développeuse", "Fullstack", "Bénin", "React", "Next.js", "Flutter", "Three.js", "Freelance"],
+  description: "Honorine GABIAM, développeuse mobile Flutter et full-stack, disponible en freelance et en télétravail. Application publiée sur l'App Store et Google Play, une dizaine de plateformes web et mobile livrées.",
+  keywords: ["Développeuse mobile", "Flutter", "Dart", "Riverpod", "Full-stack", "Freelance", "Télétravail", "Next.js", "NestJS", "Laravel", "Bénin"],
   authors: [{ name: "Honorine GABIAM" }],
   creator: "Honorine GABIAM",
     icons: {
@@ -24,8 +24,8 @@ export const metadata = {
     shortcut: '/favi.png',
   },
   openGraph: {
-    title: "Honorine GABIAM | Développeuse Fullstack",
-    description: "Portfolio immersif 3D. Création d'architectures web robustes et d'interfaces modernes.",
+    title: "Honorine GABIAM | Développeuse mobile Flutter | Full-stack",
+    description: "Application Flutter publiée sur l'App Store et Google Play, une dizaine de plateformes web et mobile livrées. Disponible en freelance et en télétravail.",
 
     url: 'https://honorine-portfolio.vercel.app/',
     siteName: 'Honorine GABIAM Portfolio',

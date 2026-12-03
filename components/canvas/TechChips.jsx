@@ -7,27 +7,23 @@ import * as THREE from 'three';
 import useMobile from '@/hooks/useMobile';
 
 const SKILLS = [
-  { name: "Dart", color: "#00B4AB", bg: "#1a1a1a" },
-  { name: "PHP", color: "#777BB4", bg: "#1a1a1a" },
-  { name: "Python", color: "#FFE873", bg: "#306998" },
-  { name: "Java", color: "#f89820", bg: "#1a1a1a" },
-  { name: "Javascript", color: "#F7DF1E", bg: "#1a1a1a" },
-  { name: "React", color: "#61DAFB", bg: "#20232a" },
-  { name: "Next.js", color: "#ffffff", bg: "#000000" },
-  { name: "Symfony", color: "#ffffff", bg: "#1a1a1a" },
-  { name: "Laravel", color: "#FF2D20", bg: "#1a1a1a" },
   { name: "Flutter", color: "#42A5F5", bg: "#1a1a1a" },
+  { name: "Dart", color: "#00B4AB", bg: "#1a1a1a" },
+  { name: "Riverpod", color: "#00E599", bg: "#1a1a1a" },
+  { name: "Dio", color: "#7DD3FC", bg: "#1a1a1a" },
+  { name: "Next.js", color: "#ffffff", bg: "#000000" },
+  { name: "React", color: "#61DAFB", bg: "#20232a" },
   { name: "Vue.js", color: "#4FC08D", bg: "#1a1a1a" },
-  { name: "Firebase", color: "#FFCA28", bg: "#1a1a1a" },
+  { name: "NestJS", color: "#E0234E", bg: "#1a1a1a" },
+  { name: "Laravel", color: "#FF2D20", bg: "#1a1a1a" },
+  { name: "Symfony", color: "#ffffff", bg: "#1a1a1a" },
+  { name: "PostgreSQL", color: "#4169E1", bg: "#1a1a1a" },
+  { name: "MySQL", color: "#4479A1", bg: "#1a1a1a" },
   { name: "MongoDB", color: "#47A248", bg: "#1a1a1a" },
-  { name: "GitHub", color: "#181717", bg: "#ffffff" },
-  { name: "Sqlite", color: "#003B57", bg: "#1a1a1a" },
-  { name: "MySql", color: "#4479A1", bg: "#1a1a1a" },
-  { name: "Trello", color: "#0079BF", bg: "#1a1a1a" },
-  { name: "Planner", color: "#0078D4", bg: "#1a1a1a" },
+  { name: "Firebase", color: "#FFCA28", bg: "#1a1a1a" },
   { name: "Figma", color: "#F24E1E", bg: "#1a1a1a" },
-  { name: "Flask", color: "#000000", bg: "#ffffff" },
-  { name: "React Native", color: "#61DAFB", bg: "#20232a" }
+  { name: "Git", color: "#F05032", bg: "#1a1a1a" },
+  { name: "Docker", color: "#2496ED", bg: "#1a1a1a" }
 ];
 
 
