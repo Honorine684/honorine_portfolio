@@ -28,6 +28,7 @@ export const STATS = [
 // cat : catégories pour les filtres (mobile, web, saas)
 // app : true si la vue téléphone est une appli publiée (écran clair)
 // offline : true si le site n'est plus en ligne
+// paused : true si la plateforme est en ligne mais sans contenu (pas de lien ni de capture)
 export const PROJECTS = [
   {
     slug: 'impact-business',
@@ -130,9 +131,10 @@ export const PROJECTS = [
     name: 'beninjeux.bj',
     color: '#FB923C',
     cat: ['web'],
+    paused: true,
     url: 'beninjeux.bj',
     tech: ['Symfony', 'Twig', 'MySQL'],
-    links: [{ fr: 'Voir le site', en: 'Visit site', href: 'https://beninjeux.bj' }],
+    links: [],
     fr: { kicker: 'Plateforme web', desc: 'Quiz interactifs à choix multiples, monétisés par la publicité.' },
     en: { kicker: 'Web platform', desc: 'Interactive multiple-choice quizzes, monetized through advertising.' },
   },

@@ -45,6 +45,7 @@ function ProjectRow({ project: p, shots, index, hidden }) {
             <a key={l.href} className={`btn ${j ? 'g' : 'p'}`} href={l.href} {...EXTERNAL}>{l[lang]} ↗</a>
           ))}
           {p.offline && <span className="off">{t.projects.offline}</span>}
+          {p.paused && <span className="off">{t.projects.paused}</span>}
         </div>
       </div>
     </article>
@@ -54,7 +55,7 @@ function ProjectRow({ project: p, shots, index, hidden }) {
 export default function Projects({ captures }) {
   const { t } = useLanguage();
   const [filter, setFilter] = useState('all');
-  const missing = PROJECTS.some((p) => !captures[p.slug]?.desktop || !captures[p.slug]?.mobile);
+  const missing = PROJECTS.some((p) => !p.offline && !p.paused && (!captures[p.slug]?.desktop || !captures[p.slug]?.mobile));
 
   const choose = (f) => {
     setFilter(f);
