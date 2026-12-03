@@ -2,6 +2,8 @@
 
 Mon portfolio de développeuse Flutter et full-stack, en français et en anglais.
 
+![Aperçu du portfolio](public/screenshot.png)
+
 Site : https://honorine-portfolio.vercel.app
 
 ## Fonctionnalités
