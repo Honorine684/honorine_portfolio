@@ -1,6 +1,7 @@
 // Source unique des projets : textes FR/EN, technos, liens et images au même endroit.
 // Pour ajouter une capture : déposer le fichier dans public/projects/ et renseigner `image`.
 // Si `image` vaut null, la carte affiche un visuel de remplacement propre.
+// Pour une capture de téléphone (format vertical), ajouter imageType: 'mobile'.
 
 export const CV_URL = '/Honorine_GABIAM_CV_Flutter.pdf';
 
@@ -8,7 +9,7 @@ export const CV_URL = '/Honorine_GABIAM_CV_Flutter.pdf';
 export const FEATURED_PROJECT = {
   title: 'Impact Business Mobile',
   year: '2026',
-  image: null, // ex. '/projects/impact-business-mobile.png'
+  image: '/projects/impact-business-mobile.jpeg',
   tags: ['Flutter', 'Dart', 'Riverpod', 'Dio', 'Push'],
   appStore: 'https://apps.apple.com/bj/app/impact-business/id6804659329?l=fr-FR',
   playStore: 'https://play.google.com/store/apps/details?id=com.impactbusiness.impact_business_mobile',
@@ -38,7 +39,7 @@ export const FEATURED_PROJECT = {
 export const PROJECTS = [
   {
     title: 'Impact Business Web',
-    image: null,
+    image: '/projects/impact-business-web.png',
     tags: ['Laravel', 'Next.js'],
     link: 'https://mag-impactbusiness.com/',
     fr: { category: 'Plateforme web', desc: "Version web d'Impact Business : publication et lecture d'articles et de magazines en ligne." },
@@ -46,7 +47,7 @@ export const PROJECTS = [
   },
   {
     title: 'VibenGo',
-    image: null,
+    image: '/projects/vibengo.png',
     tags: ['NestJS', 'Next.js', 'Dodo Payments'],
     link: 'https://vibeango.com/',
     fr: { category: 'SaaS', desc: 'SaaS de QA automatisée. Cofondatrice technique : paiement Dodo Payments, 70+ utilisateurs et 490+ scans en 3 mois.' },
@@ -54,7 +55,8 @@ export const PROJECTS = [
   },
   {
     title: 'Gestion Patop',
-    image: null,
+    image: '/projects/gestion-patop.jpeg',
+    imageType: 'mobile', // capture verticale affichée dans un cadre de téléphone
     tags: ['Laravel', 'Inertia', 'Vue.js', 'PWA'],
     link: 'https://gestionpatop.com/',
     fr: { category: 'PWA', desc: "PWA de gestion de transferts d'argent. Fonctionne hors connexion et se synchronise au retour du réseau." },
@@ -70,7 +72,7 @@ export const PROJECTS = [
   },
   {
     title: 'laculturelletv',
-    image: null,
+    image: '/projects/laculturelletv.png',
     tags: ['Laravel', 'Inertia', 'React'],
     link: 'https://laculturelletv.bj/',
     fr: { category: 'Vidéo', desc: 'Plateforme de vidéos et de rediffusion de lives YouTube.' },
@@ -78,7 +80,7 @@ export const PROJECTS = [
   },
   {
     title: 'GoldenBridge',
-    image: null,
+    image: '/projects/goldenbridge.png',
     tags: ['Next.js', 'Web3'],
     link: 'https://stake-easy.vercel.app/',
     fr: { category: 'Web3', desc: 'Plateforme de staking. Stage en développement frontend.' },

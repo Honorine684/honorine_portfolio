@@ -124,16 +124,19 @@ function FeaturedProject({ lang, t, onOpenImage }) {
     >
       <div className="grid grid-cols-1 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
         {/* Visuel */}
-        <div className="relative h-44 md:h-auto md:min-h-[340px] overflow-hidden">
+        <div className={`relative overflow-hidden md:h-auto md:min-h-[340px] ${p.image ? 'h-80' : 'h-44'}`}>
           {p.image ? (
-            <button
-              type="button"
-              onClick={() => onOpenImage(p.image)}
-              aria-label={t.projects.zoom}
-              className="absolute inset-0 cursor-zoom-in"
-            >
-              <Image src={p.image} alt={p.title} fill className="object-cover" sizes="(max-width: 768px) 100vw, 40vw" />
-            </button>
+            <div className="absolute inset-0 flex items-center justify-center p-6 bg-gradient-to-br from-brand-primary/20 via-[#0d1512] to-black">
+              <button
+                type="button"
+                onClick={() => onOpenImage(p.image)}
+                aria-label={t.projects.zoom}
+                title={t.projects.zoom}
+                className="relative h-full max-h-[420px] aspect-[9/19] rounded-[1.6rem] border-[5px] border-neutral-800 overflow-hidden shadow-[0_0_40px_rgba(0,229,153,0.25)] cursor-zoom-in hover:scale-[1.02] transition-transform"
+              >
+                <Image src={p.image} alt={`${p.title} : capture de l'application`} fill className="object-cover object-top" sizes="240px" />
+              </button>
+            </div>
           ) : (
             <ProjectPlaceholder title={p.title} icon={Smartphone} />
           )}
@@ -187,13 +190,25 @@ function ProjectCard({ project, lang, t, index, onOpenImage }) {
     >
       {/* VISUEL */}
       <div className={`relative w-full overflow-hidden shrink-0 ${project.image ? 'h-44' : 'h-32 sm:h-44'}`}>
-        {project.image ? (
+        {project.image && project.imageType === 'mobile' ? (
+          <div className="absolute inset-0 flex justify-center bg-gradient-to-br from-brand-primary/20 via-[#0d1512] to-black">
+            <button
+              type="button"
+              onClick={() => onOpenImage(project.image)}
+              aria-label={t.projects.zoom}
+              title={t.projects.zoom}
+              className="absolute top-5 w-[130px] aspect-[9/19] rounded-[1.2rem] border-4 border-neutral-800 overflow-hidden shadow-[0_0_30px_rgba(0,229,153,0.25)] cursor-zoom-in transition-transform duration-500 group-hover:-translate-y-2"
+            >
+              <Image src={project.image} alt={project.title} fill className="object-cover object-top" sizes="130px" />
+            </button>
+          </div>
+        ) : project.image ? (
           <>
             <Image
               src={project.image}
               alt={project.title}
               fill
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
+              className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
               sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             />
             <button
