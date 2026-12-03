@@ -10,15 +10,15 @@ export const translations = {
       desc: "J'ai publié une application Flutter sur l'App Store et Google Play et livré une dizaine de plateformes web et mobile, du MVP à la mise en production.",
       btn_work: "VOIR MES PROJETS",
       btn_cv: "VOIR MON CV (PDF)",
-      status: "DISPONIBLE EN FREELANCE · TÉLÉTRAVAIL"
+      status: "DISPONIBLE DÈS LE 7 DÉCEMBRE 2026 · FREELANCE\u00a0·\u00a0TÉLÉTRAVAIL"
     },
     about: {
       title: "MON",
       title_highlight: "PARCOURS",
       timeline: [
-        { year: "Juil 2025 - Présent", title: "Epitech Coding Academy", desc: "Formation intensive d'excellence en architecture logicielle et innovation." },
-        { year: "Déc 2024 - Mai 2025", title: "Développement Mobile & Web", desc: "Spécialisation sur l'écosystème JavaScript (Next.js) et Flutter." },
-        { year: "2021 - 2024", title: "Licence Système Informatique", desc: "Acquisition des fondamentaux : Algorithmique, Réseaux, Bases de données." }
+        { year: "Juil. 2025 à oct. 2026", title: "Développement full-stack", desc: "Epitech Bénin (Coding Academy). Formation intensive en développement web et mobile full-stack." },
+        { year: "Déc. 2024 à mai 2025", title: "Développement d'applications mobiles (Flutter)", desc: "Tita Formation, Bénin." },
+        { year: "Nov. 2021 à mai 2024", title: "Licence professionnelle en systèmes informatiques et logiciels", desc: "UATM, Gasa Formation." }
       ],
       badge: "Prête pour le prochain challenge"
     },
@@ -65,15 +65,15 @@ export const translations = {
       desc: "I shipped a Flutter app on the App Store and Google Play and delivered about ten web and mobile platforms, from MVP to production.",
       btn_work: "VIEW MY PROJECTS",
       btn_cv: "VIEW MY RESUME (PDF)",
-      status: "AVAILABLE FOR FREELANCE · REMOTE"
+      status: "AVAILABLE FROM DECEMBER 7, 2026 · FREELANCE\u00a0·\u00a0REMOTE"
     },
     about: {
       title: "MY",
       title_highlight: "JOURNEY",
       timeline: [
-        { year: "Jul 2025 - Present", title: "Epitech Coding Academy", desc: "Intensive excellence training in software architecture and innovation." },
-        { year: "Dec 2024 - May 2025", title: "Mobile & Web Development", desc: "Specialization in the JavaScript ecosystem (Next.js) and Flutter." },
-        { year: "2021 - 2024", title: "Bachelor Computer Systems", desc: "Acquisition of fundamentals: Algorithms, Networks, Databases." }
+        { year: "Jul 2025 to Oct 2026", title: "Full-stack development", desc: "Epitech Benin (Coding Academy). Intensive full-stack web and mobile development program." },
+        { year: "Dec 2024 to May 2025", title: "Mobile app development (Flutter)", desc: "Tita Formation, Benin." },
+        { year: "Nov 2021 to May 2024", title: "Professional bachelor's degree in computer systems and software", desc: "UATM, Gasa Formation." }
       ],
       badge: "Ready for the next challenge"
     },
