@@ -31,7 +31,7 @@ export const metadata = {
     siteName: 'Honorine GABIAM Portfolio',
     images: [
       {
-        url: '/og-image.png', // Tu devras créer une image de couverture et la mettre dans public/
+        url: '/og-flutter-2026.png', // Changer le nom du fichier à chaque nouvelle image : LinkedIn garde l'ancienne en cache selon l'URL
         width: 1200,
         height: 630,
         alt: 'Aperçu du portfolio de Honorine Gabiam',
