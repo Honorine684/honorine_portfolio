@@ -1,6 +1,6 @@
 // context/LanguageContext.js
 'use client';
-import { createContext, useContext, useState } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 import { translations } from '@/data/translations';
 
 const LanguageContext = createContext();
@@ -11,6 +11,9 @@ export function LanguageProvider({ children }) {
   const toggleLang = () => {
     setLang((prev) => (prev === 'fr' ? 'en' : 'fr'));
   };
+
+  // la langue déclarée de la page suit le bouton FR/EN (lecteurs d'écran, traduction automatique)
+  useEffect(() => { document.documentElement.lang = lang; }, [lang]);
 
   const t = translations[lang]; // On récupère l'objet de traduction correspondant
 

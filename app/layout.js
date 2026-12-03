@@ -1,11 +1,11 @@
-import { Inter, Orbitron } from "next/font/google";
+import { Inter, Orbitron, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 // 1. IMPORTER LE PROVIDER
 import { LanguageProvider } from "@/context/LanguageContext";
 import { Analytics } from "@vercel/analytics/next"
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const orbitron = Orbitron({ subsets: ["latin"], variable: "--font-orbitron" });
-import Logo from '@/components/ui/Logo';
+const orbitron = Orbitron({ subsets: ["latin"], weight: ["600", "800"], variable: "--font-orbitron" });
+const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["500"], variable: "--font-mono" });
 
 export const metadata = {
   metadataBase: new URL('https://honorine-portfolio.vercel.app/'), // Remplace par ton URL Vercel finale
@@ -48,9 +48,12 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="fr">
-      <body className={`${inter.variable} ${orbitron.variable} font-sans antialiased`}>
-        {/* 2. ENVELOPPER TOUT LE SITE */}
+    <html lang="fr" className={`no-js ${inter.variable} ${orbitron.variable} ${mono.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Marque la page quand le JS est actif : les animations d'apparition ne masquent le contenu que dans ce cas */}
+        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.replace('no-js','js')" }} />
+      </head>
+      <body>
         <LanguageProvider>
           {children}
           <Analytics/>
