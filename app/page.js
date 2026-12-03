@@ -101,7 +101,11 @@ export default function Home() {
                 </h2>
                 
                 <h3 className="text-xl sm:text-2xl md:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-brand-secondary leading-snug">
-                    {t.hero.role}
+                    {(() => {
+                      // Le titre ne se coupe qu'avant "| Full-stack", jamais au milieu du mot
+                      const [main, suffix] = t.hero.role.split(' | ');
+                      return suffix ? <>{main} <span className="whitespace-nowrap">| {suffix}</span></> : main;
+                    })()}
                 </h3>
                 
                 <p className="text-slate-400 text-xs sm:text-sm md:text-base mt-4 md:mt-6 mb-6 md:mb-8 max-w-lg font-sans mx-auto md:mx-0 leading-relaxed">
